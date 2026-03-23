@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    margin: 40px;
+    padding: 20px;
+}
+h1 {
+    color: #000000;
+    text-align: left;
+    background-color: rgb(255, 255, 255);
+}
+h3 { 
+    color: #13bd0d;
+}
+h4 {
+    color: #2b7be4;
+}
+
+#info {
+    background-color: rgb(255, 255, 255);
+}
